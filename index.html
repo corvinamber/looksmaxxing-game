@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#08080f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Aura Maxxing">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322e6ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff2e93%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20fill%3D%22%2308080f%22%2F%3E%3Cpath%20d%3D%22M150%20250V172Q150%20100%20256%20100Q362%20100%20362%20172V250%22%20fill%3D%22none%22%20stroke%3D%22%234a4a7a%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M190%20204L236%20196M276%20196L322%20204%22%20stroke%3D%22%23f3f3ff%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M142%20250L176%20360L256%20424L336%20360L370%20250%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%2226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Aura%20Maxxing%22%2C%22short_name%22%3A%22Aura%22%2C%22description%22%3A%22Idle-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%20%D0%BB%D1%83%D0%BA%D1%81%D0%BC%D0%B0%D0%BA%D1%81%D0%B8%D0%BD%D0%B3%20%D0%B8%20%D1%81%D0%B0%D0%BC%D0%BE%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308080f%22%2C%22theme_color%22%3A%22%2308080f%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%2520512%2520512%2522%253E%253Cdefs%253E%253ClinearGradient%2520id%253D%2522g%2522%2520x1%253D%25220%2522%2520y1%253D%25220%2522%2520x2%253D%25221%2522%2520y2%253D%25221%2522%253E%253Cstop%2520offset%253D%25220%2522%2520stop-color%253D%2522%252322e6ff%2522%252F%253E%253Cstop%2520offset%253D%25221%2522%2520stop-color%253D%2522%2523ff2e93%2522%252F%253E%253C%252FlinearGradient%253E%253C%252Fdefs%253E%253Crect%2520width%253D%2522512%2522%2520height%253D%2522512%2522%2520fill%253D%2522%252308080f%2522%252F%253E%253Cpath%2520d%253D%2522M150%2520250V172Q150%2520100%2520256%2520100Q362%2520100%2520362%2520172V250%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%25234a4a7a%2522%2520stroke-width%253D%252214%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%252F%253E%253Cpath%2520d%253D%2522M190%2520204L236%2520196M276%2520196L322%2520204%2522%2520stroke%253D%2522%2523f3f3ff%2522%2520stroke-width%253D%252212%2522%2520stroke-linecap%253D%2522round%2522%252F%253E%253Cpath%2520d%253D%2522M142%2520250L176%2520360L256%2520424L336%2520360L370%2520250%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522url%2528%2523g%2529%2522%2520stroke-width%253D%252226%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%252F%253E%253C%252Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D">
+<title>Aura Maxxing</title>
+<style>
+:root{
+  --bg:#08080f; --panel:#12121f; --panel2:#1a1a2e; --line:#26263f;
+  --text:#f3f3ff; --dim:#8b8bab;
+  --cyan:#22e6ff; --pink:#ff2e93; --violet:#8a5cff;
+  --lvl:0;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--text);
+  font-family:ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+  user-select:none;-webkit-user-select:none;touch-action:manipulation;overscroll-behavior:none}
+#app{height:100dvh;max-width:480px;margin:0 auto;display:flex;flex-direction:column;
+  padding:env(safe-area-inset-top,0) 14px env(safe-area-inset-bottom,0);
+  background:radial-gradient(120% 60% at 50% 38%,rgba(138,92,255,.16),transparent 70%)}
+
+/* top */
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:8px;height:34px}
+.mini{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:10px;
+  width:34px;height:30px;font-size:14px;cursor:pointer}
+.mini:active{transform:scale(.92)}
+.grp{display:flex;gap:6px}
+.mini.wide{width:auto;padding:0 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.mini.off{opacity:.6}
+.stats{text-align:center;padding:2px 0 6px}
+.aura{font-size:clamp(38px,12vw,54px);font-weight:900;letter-spacing:-.02em;line-height:1.05;
+  background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 14px rgba(34,230,255,.35))}
+.unit{font-size:13px;color:var(--dim);margin-top:2px}
+.rates{display:flex;justify-content:center;gap:8px;margin-top:8px;font-size:13px;font-weight:700}
+.rates span{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+.rates b{color:var(--cyan)} .rates i{font-style:normal;color:var(--pink)}
+.rank{margin:10px 4px 0}
+.rank-row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:800}
+.rank-row small{font-weight:600;color:var(--dim);font-size:12px}
+.prog{height:7px;border-radius:9px;background:var(--panel2);margin-top:6px;overflow:hidden}
+.prog>div{height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--violet),var(--pink));
+  box-shadow:0 0 10px var(--pink);transition:width .25s}
+
+/* tap zone */
+#arena{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#tap{--s:min(56vw,34dvh);width:var(--s);height:var(--s);border-radius:50%;border:0;cursor:pointer;position:relative;
+  background:radial-gradient(circle at 50% 40%,#232344,#0f0f1d 70%);
+  box-shadow:0 0 calc(24px + var(--lvl)*50px) rgba(34,230,255,calc(.25 + var(--lvl)*.4)),
+             0 0 calc(50px + var(--lvl)*70px) rgba(255,46,147,calc(.15 + var(--lvl)*.3)),
+             inset 0 0 30px rgba(138,92,255,.25);
+  outline-offset:6px}
+#tap::before{content:"";position:absolute;inset:-5px;border-radius:50%;z-index:-1;
+  background:conic-gradient(var(--cyan),var(--violet),var(--pink),var(--cyan));animation:spin 6s linear infinite}
+#tap::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 40%,#232344,#0f0f1d 70%)}
+#tap{isolation:isolate}
+#face{position:absolute;inset:3px;border-radius:50%;overflow:hidden;z-index:1;pointer-events:none;background:#f6f5ef}
+#face svg,#face img{width:100%;height:100%;display:block;object-fit:cover}
+#tap.adam{animation:aura 2.4s ease-in-out infinite}
+@keyframes aura{50%{box-shadow:0 0 90px 16px rgba(138,92,255,.75),0 0 150px 30px rgba(255,46,147,.45)}}
+.corner{position:absolute;top:2px;left:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start;z-index:6}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:10px;padding:6px 9px;font:inherit;font-size:11px;cursor:pointer}
+.chip:active{transform:scale(.95)}
+.hint{position:absolute;bottom:4px;left:0;right:0;text-align:center;font-size:12px;color:var(--dim);pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pop{position:absolute;pointer-events:none;font-weight:900;font-size:26px;color:#fff;z-index:5;
+  text-shadow:0 0 10px var(--cyan),0 0 22px var(--pink);animation:up .8s ease-out forwards;transform:translate(-50%,-50%)}
+@keyframes up{0%{opacity:1;transform:translate(-50%,-50%) scale(.7)}20%{transform:translate(-50%,-90%) scale(1.15)}
+  100%{opacity:0;transform:translate(-50%,-260%) scale(1)}}
+
+/* upgrades */
+#list{flex:0 0 38%;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:2px 0 10px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;border-top:1px solid var(--line);padding-top:10px}
+#list::-webkit-scrollbar{display:none}
+.up{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;text-align:left;color:var(--text);flex:0 0 auto;
+  background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px 12px;cursor:pointer;font:inherit;
+  transition:transform .12s,border-color .2s,box-shadow .2s,opacity .2s}
+.up:active{transform:scale(.97)}
+.up.can{border-color:var(--cyan);box-shadow:0 0 16px rgba(34,230,255,.22)}
+.up:not(.can){opacity:.55}
+.ic{font-size:26px;width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tx{flex:1;min-width:0}
+.tx b{display:block;font-size:14px;line-height:1.2}
+.tx span{font-size:12px;color:var(--dim)}
+.tx em{font-style:normal;color:var(--pink);font-size:12px;font-weight:700;margin-left:6px}
+.cost{font-weight:900;font-size:15px;color:var(--cyan);white-space:nowrap}
+.up:not(.can) .cost{color:var(--dim)}
+.flash{animation:flash .45s}
+@keyframes flash{0%{background:rgba(34,230,255,.3)}100%{background:var(--panel)}}
+
+#toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0) + 56px);transform:translate(-50%,-20px);opacity:0;
+  background:linear-gradient(90deg,var(--violet),var(--pink));padding:10px 18px;border-radius:14px;font-weight:800;font-size:14px;
+  text-align:center;max-width:86vw;pointer-events:none;transition:.3s;z-index:20;box-shadow:0 8px 30px rgba(255,46,147,.4)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){#tap::before,#tap.adam{animation:none}.pop{animation-duration:.01s}}
+@media (max-height:640px){#list{flex-basis:44%}.rates{margin-top:4px}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="bar">
+    <div class="grp">
+      <button class="mini" id="snd" aria-label="Звуки клика">🔊</button>
+      <button class="mini wide" id="mus" aria-pressed="true">🎵 Музыка: ВКЛ</button>
+      <button class="mini" id="nxt" aria-label="Следующий трек">⏭</button>
+    </div>
+    <button class="mini" id="reset" aria-label="Сбросить прогресс">⟲</button>
+  </div>
+  <div class="stats">
+    <div class="aura" id="aura">0</div>
+    <div class="unit">Аура</div>
+    <div class="rates"><span><b id="ips">0</b> / сек</span><span><i id="pw">+1</i> за тап</span></div>
+    <div class="rank">
+      <div class="rank-row"><span id="rname">Новичок</span><small id="rnext"></small></div>
+      <div class="prog"><div id="bar"></div></div>
+    </div>
+  </div>
+
+  <div id="arena">
+    <button id="tap" aria-label="Тренировка челюсти">
+      <div id="face"></div>
+    </button>
+    <div class="hint">Мьюинг: жми, пока челюсть не заметят</div>
+    <div class="corner"><button class="chip" id="up">📷 Загрузить своё фото</button><button class="chip" id="unup" hidden>↺ Вернуть скетчи</button></div>
+    <input type="file" id="file" accept="image/*" hidden>
+  </div>
+
+  <div id="list" aria-label="Улучшения"></div>
+</div>
+<div id="toast"></div>
+
+<script>
+(()=>{
+const KEY='auraMaxxing_v1';
+const U=[
+ {ic:'👅',n:'Mewing (Мьюинг)',d:'Правильное положение языка 24/7 · +1 к силе тапа',base:15,click:1},
+ {ic:'🧴',n:'Softmaxxing (Софтмаксинг)',d:'Уход за кожей, укладка и базовый стиль · +2 Ауры в секунду',base:100,ps:2},
+ {ic:'👁️',n:'Hunter Eyes (Охотничий взгляд)',d:'Тренировка круговых мышц глаз и бровей · +5 к силе тапа',base:500,click:5},
+ {ic:'🗿',n:'Bonesmashing (Бонсмэшинг)',d:'Экстремальная проработка скул и линии челюсти · +15 Ауры в секунду',base:3000,ps:15},
+ {ic:'🧬',n:'Hardmaxxing (Хардмаксинг)',d:'Максимальная трансформация и выход на пик генетики · +50 Ауры в секунду',base:15000,ps:50}
+];
+const R=[
+ {t:0,n:'sub 3'},{t:150,n:'sub 5'},{t:1500,n:'ltn'},{t:15000,n:'mtn'},
+ {t:150000,n:'htn'},{t:1500000,n:'chad'},{t:15000000,n:'true adam'}
+];
+let S={aura:0,total:0,own:U.map(()=>0),t:Date.now(),mute:false};
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.own)&&x.own.length===U.length)S=Object.assign(S,x)}catch(e){}
+
+const $=id=>document.getElementById(id);
+const fmt=n=>{n=Math.floor(n);if(n<1e3)return''+n;const s=['K','M','B','T'];let i=-1;
+  while(n>=1e3&&i<3){n/=1e3;i++}return(n<10?n.toFixed(2):n<100?n.toFixed(1):Math.floor(n))+s[i]};
+const cost=i=>Math.ceil(U[i].base*Math.pow(1.15,S.own[i]));
+const power=()=>1+U.reduce((a,u,i)=>a+(u.click||0)*S.own[i],0);
+const ips=()=>U.reduce((a,u,i)=>a+(u.ps||0)*S.own[i],0);
+const rankIdx=()=>{let k=0;R.forEach((r,i)=>{if(S.total>=r.t)k=i});return k};
+
+/* faces: black-and-white sketch portraits */
+let faceK=-1,photo=null;
+try{photo=localStorage.getItem(KEY+'_photo')}catch(e){}
+const M=(x,i)=>`<g id="${i}">${x}</g><use href="#${i}" transform="translate(200 0) scale(-1 1)"/>`;
+const E=(x,y,w,t,b,r,k)=>`<path d="M${x+w} ${y}Q${x} ${y-t} ${x-w} ${y-k}Q${x} ${y+b} ${x+w} ${y}Z" fill="#fff"/><circle cx="${x+1}" cy="${y}" r="${r}" fill="#111"/>`;
+const ln=(d,w)=>`<path d="${d}"${w?` stroke-width="${w}"`:''}/>`;
+const hd=d=>`<path d="${d}" fill="#fff"/>`;
+const V=(inner,bg='')=>`<svg viewBox="0 0 200 200" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect width="200" height="200" fill="#f6f5ef" stroke="none"/>${bg}${inner}</svg>`;
+const body=`<path d="M82 134L82 170Q100 180 118 170L118 134Z" fill="#fff"/><path d="M0 200Q16 172 80 166Q100 182 120 166Q184 172 200 200Z" fill="#fff"/>`;
+const ears=M(`<path d="M64 88Q53 88 55 100Q57 110 66 106" fill="#fff"/>`,'e');
+const nose=ln('M98 88Q96 106 93 111Q100 116 107 111Q104 106 102 88');
+const rays=Array.from({length:28},(_,i)=>{const a=i/28*6.283;return`M${100+60*Math.cos(a)} ${100+60*Math.sin(a)}L${100+125*Math.cos(a)} ${100+125*Math.sin(a)}`}).join('');
+const F=[
+/* sub 3: tired, sparse hair, bags, uneven skin, narrow chin */
+V(body+ears+hd('M64 76Q62 50 100 48Q138 50 136 76L132 108Q128 136 112 152Q100 160 88 152Q72 136 68 108Z')+
+ ln('M70 64Q72 52 79 46M85 52L83 38M99 48L101 34M114 50L119 37M127 57L136 46M66 72L56 66')+
+ ln('M78 67Q100 62 122 67M82 72Q100 69 118 72',1.4)+
+ M(E(80,89,10,7,8,2.2,0)+ln('M69 99Q80 107 92 99M71 103Q80 110 90 103',1.5)+ln('M67 81Q78 75 91 73',2.6)+ln('M71 112Q76 126 90 138',1.5),'f')+
+ nose+ln('M92 133Q100 128 108 133')+
+ '<g fill="#111" stroke="none"><circle cx="75" cy="113" r="1.7"/><circle cx="123" cy="118" r="1.5"/><circle cx="84" cy="122" r="1.3"/><circle cx="112" cy="108" r="1.3"/></g>'),
+/* sub 5: rounder face, basic proportions, messy short hair */
+V(body+ears+hd('M60 78Q60 48 100 47Q140 48 140 78L140 108Q138 140 116 154Q100 162 84 154Q62 140 60 108Z')+
+ hd('M60 76Q54 42 100 38Q146 42 140 76Q132 58 112 60Q100 68 84 60Q68 58 60 76Z')+
+ ln('M72 52L78 60M88 46L92 56M104 45L106 56M120 47L120 58M132 54L128 63',1.6)+
+ M(E(80,91,10,9,9,2.9,0)+ln('M69 100Q80 105 91 100',1.6)+ln('M68 81Q79 77 91 80',2.6)+ln('M66 116Q70 130 84 138',1.4),'f')+
+ nose+ln('M90 133Q100 137 110 133')),
+/* ltn: neat fringe, clean skin, calm face */
+V(body+ears+hd('M64 74Q64 50 100 48Q136 50 136 74L134 108Q130 138 112 152Q100 160 88 152Q70 138 66 108Z')+
+ hd('M58 94Q48 42 100 36Q152 42 142 94L136 80Q135 68 128 62Q100 72 72 62Q65 68 64 80Z')+
+ ln('M72 63L70 77M84 66L83 76M96 68L96 77M108 68L109 77M120 66L123 76M131 63L134 76',1.6)+
+ M(E(80,90,9,7,7,2.5,0)+ln('M69 80Q79 76 91 79',2.4),'f')+
+ nose+ln('M92 131Q100 134 108 131')),
+/* mtn: symmetrical, straight nose, confident eyes */
+V(body+ears+hd('M63 76Q63 50 100 48Q137 50 137 76L135 108Q131 136 114 150Q100 158 86 150Q69 136 65 108Z')+
+ hd('M60 88Q50 44 100 36Q150 42 140 88Q138 70 128 62Q104 66 80 56Q68 66 60 88Z')+
+ ln('M70 60Q96 48 128 62M78 52Q102 42 126 52M66 72Q80 60 96 58',1.6)+
+ M(E(80,89,10,7,6,2.7,1.5)+ln('M68 79Q80 73 92 78',3)+ln('M70 97Q80 100 90 97',1.4),'f')+
+ nose+ln('M91 130Q100 127 109 130Q100 137 91 130')+ln('M92 130Q100 131.5 108 130',1.4)),
+/* htn: voluminous styled hair, expressive eyes and brows, defined oval */
+V(body+ears+hd('M62 76Q62 52 100 50Q138 52 138 76L136 106Q130 138 112 152L100 160L88 152Q70 138 64 106Z')+
+ hd('M58 92Q42 52 68 34Q100 16 134 34Q160 52 142 92L136 76Q132 62 120 58Q100 54 80 58Q68 62 64 76Z')+
+ ln('M66 42Q84 28 100 33M90 37Q108 24 128 36M72 52Q92 40 108 47M112 46Q130 40 138 54M80 58Q90 50 102 52',1.7)+
+ M(E(80,90,11,9,7,3.1,1)+ln('M68 88Q80 80 92 86',2.6)+ln('M65 79Q79 70 93 77',3.4)+ln('M66 104Q72 118 86 128',1.4),'f')+
+ nose+ln('M91 133Q100 129 109 133Q100 140 91 133')),
+/* chad: sharp cheekbones, square jaw, hunter eyes, tousled hair, stubble */
+V(body+ears+hd('M62 76Q62 54 100 52Q138 54 138 76L140 114L134 142L118 156L82 156L66 142L60 114Z')+
+ hd('M54 98Q40 52 68 34L76 42L84 28L96 38L108 26L118 38L130 30L134 44L146 40Q162 62 146 98L138 80Q132 64 122 64L112 72L100 62L88 72L78 64Q68 66 62 82Z')+
+ ln('M70 46L80 64M92 40L98 62M114 40L110 64M134 50L124 66M60 66L72 76M142 68L132 78',1.8)+
+ M(E(80,91,11,4,4,2.4,3)+ln('M68 90Q80 85 92 91',3.2)+ln('M65 80L92 85',3.6)+ln('M70 98Q80 100 90 97',1.3)+
+  ln('M63 100Q72 108 80 124M67 94Q74 100 78 112',1.4)+ln('M66 132L74 142M76 138L84 148M70 124L76 130',1.2),'f')+
+ nose+ln('M90 134Q100 131 110 134',3)),
+/* true adam: long thick black hair, perfect symmetry, strong cheekbones and jaw, aura */
+V('<path d="M42 200Q28 120 44 70Q54 22 100 18Q146 22 156 70Q172 120 158 200Z" fill="#111"/>'+
+ '<path d="M0 200Q16 176 80 168Q100 182 120 168Q184 176 200 200Z" fill="#111"/>'+
+ '<path d="M84 136L84 172Q100 182 116 172L116 136Z" fill="#fff"/>'+ears+
+ hd('M66 80Q66 58 100 56Q134 58 134 80L136 112L130 138L116 154L100 160L84 154L70 138L64 112Z')+
+ M(E(80,92,11,6,5,3.2,2)+ln('M67 91Q80 84 93 91',3.4)+ln('M66 82Q80 76 93 82',3.6)+ln('M66 100Q74 118 90 128',1.6)+ln('M68 96Q72 108 82 118',1.2),'f')+
+ nose+ln('M90 136Q100 131 110 136Q100 142 90 136')+ln('M100 148L100 152',1.5)+
+ '<path d="M100 36Q64 42 60 100L58 200L76 200Q70 130 72 96Q76 72 100 64Q124 72 128 96Q130 130 124 200L142 200L140 100Q136 42 100 36Z" fill="#111"/>'+
+ M('<path d="M57 80Q49 140 53 196M65 70Q58 130 62 196" stroke="#f6f5ef" stroke-width="1.3"/>','g'),
+ `<path d="${rays}" stroke="#8a5cff" stroke-width="2.5" opacity=".5"/><circle cx="100" cy="100" r="96" stroke="#22e6ff" stroke-width="3" opacity=".7"/>`)
+];
+function drawFace(){
+  const f=$('face');
+  f.innerHTML=photo?`<img alt="" src="${photo}">`:F[faceK];
+  tap.classList.toggle('adam',faceK===R.length-1);
+  f.animate([{transform:'scale(1.12)',filter:'brightness(1.5)'},{transform:'none',filter:'none'}],{duration:350});
+}
+
+/* audio */
+let ac=null;
+function tone(f,d,type='triangle',v=.05,to=0,delay=0){
+  if(S.mute)return;
+  try{
+    ac=ac||new(window.AudioContext||window.webkitAudioContext)();
+    if(ac.state==='suspended')ac.resume();
+    const t=ac.currentTime+delay,o=ac.createOscillator(),g=ac.createGain();
+    o.type=type;o.frequency.setValueAtTime(f,t);if(to)o.frequency.exponentialRampToValueAtTime(to,t+d);
+    g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+    o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d+.02);
+  }catch(e){}
+}
+const sClick=()=>tone(420+Math.random()*180,.07,'triangle',.045,900);
+const sBuy=()=>{tone(523,.12,'sine',.06);tone(784,.16,'sine',.06,0,.07)};
+const sRank=()=>[523,659,784,1047].forEach((f,i)=>tone(f,.22,'triangle',.06,0,i*.09));
+
+/* ui */
+let toastT;
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2600)}
+
+const list=$('list'),cards=[];
+U.forEach((u,i)=>{
+  const b=document.createElement('button');b.className='up';
+  b.innerHTML=`<div class="ic">${u.ic}</div><div class="tx"><b>${u.n}</b><span>${u.d}</span><em></em></div><div class="cost"></div>`;
+  b.onclick=()=>buy(i);list.appendChild(b);
+  cards.push({el:b,lvl:b.querySelector('em'),cost:b.querySelector('.cost')});
+});
+
+function buy(i){
+  const c=cost(i);
+  if(S.aura<c){tone(160,.12,'square',.03);return}
+  S.aura-=c;S.own[i]++;sBuy();
+  cards[i].el.classList.remove('flash');void cards[i].el.offsetWidth;cards[i].el.classList.add('flash');
+  save();render();
+}
+
+let lastRank=rankIdx();
+function render(){
+  $('aura').textContent=fmt(S.aura);
+  $('ips').textContent=fmt(ips());
+  $('pw').textContent='+'+fmt(power());
+  const k=rankIdx(),cur=R[k],nx=R[k+1];
+  $('rname').textContent=cur.n;
+  $('rnext').textContent=nx?`до «${nx.n}»: ${fmt(nx.t-S.total)}`:'максимум';
+  $('bar').style.width=(nx?Math.min(100,(S.total-cur.t)/(nx.t-cur.t)*100):100)+'%';
+  document.documentElement.style.setProperty('--lvl',(k/(R.length-1)).toFixed(2));
+  if(k>lastRank){toast('Новый ранг: '+cur.n+' 🔥');sRank()}
+  if(k!==faceK){faceK=k;drawFace()}
+  lastRank=k;
+  U.forEach((u,i)=>{
+    const c=cards[i],p=cost(i);
+    c.lvl.textContent=S.own[i]?'ур. '+S.own[i]:'';
+    c.cost.textContent=fmt(p);
+    c.el.classList.toggle('can',S.aura>=p);
+  });
+}
+
+/* tap */
+const arena=$('arena'),tap=$('tap');
+function hit(x,y){
+  const p=power();S.aura+=p;S.total+=p;sClick();
+  tap.animate([{transform:'scale(1)'},{transform:'scale(.93)'},{transform:'scale(1.04)'},{transform:'scale(1)'}],{duration:180,easing:'ease-out'});
+  const r=arena.getBoundingClientRect(),d=document.createElement('div');
+  d.className='pop';d.textContent='+'+fmt(p);
+  d.style.left=(x-r.left+(Math.random()*50-25))+'px';d.style.top=(y-r.top-20)+'px';
+  arena.appendChild(d);d.addEventListener('animationend',()=>d.remove());
+  if(navigator.vibrate)try{navigator.vibrate(8)}catch(e){}
+  render();
+}
+tap.addEventListener('pointerdown',e=>{e.preventDefault();hit(e.clientX,e.clientY)});
+tap.addEventListener('click',e=>{if(e.detail===0){const r=tap.getBoundingClientRect();hit(r.left+r.width/2,r.top+r.height/2)}});
+
+/* loop & save */
+let prev=performance.now();
+setInterval(()=>{
+  const n=performance.now(),dt=(n-prev)/1000;prev=n;
+  const g=ips()*Math.min(dt,1);
+  if(g>0){S.aura+=g;S.total+=g;render()}
+},100);
+function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+setInterval(save,5000);
+addEventListener('pagehide',save);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
+
+/* custom photo */
+const fi=$('file'),unup=$('unup');
+const syncUp=()=>{unup.hidden=!photo};
+$('up').onclick=()=>fi.click();
+fi.onchange=()=>{
+  const f=fi.files[0];if(!f)return;
+  const img=new Image(),u=URL.createObjectURL(f);
+  img.onload=()=>{
+    const c=document.createElement('canvas'),z=360,m=Math.min(img.width,img.height);
+    c.width=c.height=z;
+    c.getContext('2d').drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,z,z);
+    photo=c.toDataURL('image/jpeg',.82);URL.revokeObjectURL(u);
+    try{localStorage.setItem(KEY+'_photo',photo)}catch(e){toast('Фото не сохранится после перезагрузки')}
+    syncUp();drawFace();
+  };
+  img.onerror=()=>toast('Не удалось открыть изображение');
+  img.src=u;fi.value='';
+};
+unup.onclick=()=>{photo=null;try{localStorage.removeItem(KEY+'_photo')}catch(e){}syncUp();drawFace()};
+syncUp();
+
+/* apple-touch-icon: iOS needs PNG, so render the SVG favicon to a canvas */
+(()=>{const i=new Image();i.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=180;
+  c.getContext('2d').drawImage(i,0,0,180,180);const l=document.createElement('link');
+  l.rel='apple-touch-icon';l.href=c.toDataURL('image/png');document.head.appendChild(l)}catch(e){}};
+  i.src=document.querySelector('link[rel=icon]').href})();
+/* background music */
+// Список треков из папки music/ (имена и расширения — как у ваших файлов).
+const TRACKS = [
+  'music/track1.mp3.mp3',
+  'music/track2.mp3.mp3',
+  'music/track3.mp3.mp3',
+  'music/track4.mp3.mp3',
+  'music/track5.mp3.mp3',
+  'music/track6.mp3.mp3',
+  'music/track7.mp3.mp3',
+  'music/track8.mp3.mp3',
+  'music/track9.m4a',
+  'music/track10.m4a',
+  'music/track11.m4a',
+  'music/track12.m4a'
+];
+
+const MKEY=KEY+'_music';
+let musicOn=true,cur=-1,live=false;
+try{musicOn=localStorage.getItem(MKEY)!=='off'}catch(e){}
+const bgm=new Audio();bgm.preload='auto';bgm.volume=.35;
+const bad=new Set(); // файлы, которые не удалось загрузить
+const gestures=['pointerup','touchend','click','keydown'];
+const detach=()=>gestures.forEach(g=>removeEventListener(g,onGesture,true));
+
+function pick(){
+  const ok=TRACKS.map((_,i)=>i).filter(i=>!bad.has(i));
+  const other=ok.filter(i=>i!==cur);
+  const pool=other.length?other:ok;           // без повтора, если есть выбор
+  return pool.length?pool[Math.floor(Math.random()*pool.length)]:-1;
+}
+function play(){
+  const r=bgm.play();
+  if(r&&r.catch)r.then(detach).catch(()=>{}); // автозапуск запрещён или файл не найден: ждём жест / onerror
+}
+function playNext(){
+  const i=pick();if(i<0)return;               // все файлы недоступны — тихо останавливаемся
+  cur=i;bgm.src=TRACKS[i];play();
+}
+function startMusic(){
+  if(!musicOn)return;
+  if(!bgm.src||bgm.error)playNext();else play();
+}
+bgm.onplaying=()=>{live=true};
+bgm.onended=()=>{if(musicOn)playNext()};
+bgm.onerror=()=>{if(cur>=0)bad.add(cur);if(musicOn)playNext()};
+
+function onGesture(e){
+  if(e.target.closest&&e.target.closest('#mus,#nxt'))return;
+  startMusic();
+}
+gestures.forEach(g=>addEventListener(g,onGesture,true)); // первый тап запускает музыку
+
+const musBtn=$('mus');
+function syncMus(){
+  musBtn.textContent=musicOn?'🎵 Музыка: ВКЛ':'🎧 Музыка: ВЫКЛ';
+  musBtn.classList.toggle('off',!musicOn);
+  musBtn.setAttribute('aria-pressed',musicOn);
+}
+function saveMus(){try{localStorage.setItem(MKEY,musicOn?'on':'off')}catch(e){}}
+musBtn.onclick=()=>{
+  musicOn=!musicOn;saveMus();syncMus();
+  if(musicOn){bad.clear();startMusic()}else bgm.pause();
+};
+$('nxt').onclick=()=>{
+  if(!musicOn){musicOn=true;saveMus();syncMus()}
+  bad.clear();playNext();
+};
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)bgm.pause();else if(musicOn&&live)play();
+});
+syncMus();
+
+/* controls */
+const sndBtn=$('snd');
+const sndIcon=()=>sndBtn.textContent=S.mute?'🔇':'🔊';
+sndBtn.onclick=()=>{S.mute=!S.mute;sndIcon();save();if(!S.mute)sClick()};
+$('reset').onclick=()=>{
+  if(confirm('Сбросить весь прогресс? Аура испарится.')){
+    try{localStorage.removeItem(KEY)}catch(e){}
+    S={aura:0,total:0,own:U.map(()=>0),t:Date.now(),mute:S.mute};lastRank=0;render();toast('Прогресс сброшен. Начинаем с нуля.')
+  }
+};
+
+/* offline income */
+sndIcon();
+(()=>{
+  const sec=Math.min((Date.now()-S.t)/1000,7200),g=ips()*sec*.5;
+  if(sec>30&&g>=1){S.aura+=g;S.total+=g;lastRank=rankIdx();setTimeout(()=>toast('Пока тебя не было: +'+fmt(g)+' Ауры'),400)}
+})();
+lastRank=rankIdx();
+render();
+})();
+</script>
+</body>
+</html>
